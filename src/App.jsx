@@ -25,7 +25,7 @@ export default function App() {
   const [sdMode, setSdMode] = useState(0); // 0: 小数, 1: 最简分数, 2: 带分数
   const [ans, setAns] = useState(0); // 上一次的计算结果 (Ans)
   
-  // 卡西欧特殊状态
+  // 计算器特殊修饰键状态
   const [shiftActive, setShiftActive] = useState(false);
   const [alphaActive, setAlphaActive] = useState(false);
   const [angleUnit, setAngleUnit] = useState('DEG'); // 'DEG', 'RAD'
@@ -1148,7 +1148,7 @@ export default function App() {
             ))}
           </div>
           
-          <span className="text-[10px] font-semibold text-slate-500 tracking-wide">fx-991EX CLASSWIZ</span>
+          <span className="text-[10px] font-semibold text-slate-500 tracking-wide">SCIENTIFIC CALCULATOR</span>
           
           <button 
             onClick={() => { triggerHapticFeedback('click'); setIsMenuOpen(!isMenuOpen); }}
@@ -1161,7 +1161,7 @@ export default function App() {
 
         {/* 太阳能板仿真饰条 */}
         <div className="flex justify-between items-center h-5 px-1 shrink-0 mt-1">
-          <span className="text-[11px] font-bold tracking-widest text-slate-400 italic">CASIO</span>
+          <span className="text-[11px] font-bold tracking-widest text-slate-400 italic">DIGITAL</span>
           <div className="w-20 h-3 bg-amber-950/80 border border-slate-800 rounded flex gap-0.5 p-0.5 shadow-inner">
             <div className="flex-1 bg-amber-900/35 border-r border-amber-950/50" />
             <div className="flex-1 bg-amber-900/35 border-r border-amber-950/50" />
